@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icône Material Design « meeting_room » (Apache License 2.0, Google). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M14,6 L14,21 L3,21 L3,19 L5,19 L5,3 L14,3 L14,4 L19,4 L19,19 L21,19 L21,21 L17,21 L17,6 L14,6 Z M10,11 L10,13 L12,13 L12,11 L10,11 Z" />
+</vector>

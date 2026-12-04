@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icône Material Design « photo_camera » (Apache License 2.0, Google). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M15.2,12 C15.2,12.562 15.052,13.114 14.771,13.6 C14.49,14.086 14.086,14.49 13.6,14.771 C13.114,15.052 12.562,15.2 12,15.2 C11.438,15.2 10.886,15.052 10.4,14.771 C9.914,14.49 9.51,14.086 9.229,13.6 C8.948,13.114 8.8,12.562 8.8,12 C8.8,11.438 8.948,10.886 9.229,10.4 C9.51,9.914 9.914,9.51 10.4,9.229 C10.886,8.948 11.438,8.8 12,8.8 C12.562,8.8 13.114,8.948 13.6,9.229 C14.086,9.51 14.49,9.914 14.771,10.4 C15.052,10.886 15.2,11.438 15.2,12 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M9,2 L7.17,4 L4,4 C2.9,4 2,4.9 2,6 L2,18 C2,19.1 2.9,20 4,20 L20,20 C21.1,20 22,19.1 22,18 L22,6 C22,4.9 21.1,4 20,4 L16.83,4 L15,2 L9,2 Z M12,17 C9.24,17 7,14.76 7,12 C7,9.24 9.24,7 12,7 C14.76,7 17,9.24 17,12 C17,14.76 14.76,17 12,17 Z" />
+</vector>

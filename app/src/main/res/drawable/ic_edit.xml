@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icône Material Design « edit » (Apache License 2.0, Google). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M3,17.25 L3,21 L6.75,21 L17.81,9.94 L14.06,6.19 L3,17.25 Z M20.71,7.04 C20.834,6.916 20.923,6.762 20.968,6.593 C21.014,6.424 21.014,6.246 20.968,6.077 C20.923,5.908 20.834,5.754 20.71,5.63 L18.37,3.29 C18.246,3.166 18.092,3.077 17.923,3.032 C17.754,2.986 17.576,2.986 17.407,3.032 C17.238,3.077 17.084,3.166 16.96,3.29 L15.13,5.12 L18.88,8.87 L20.71,7.04 Z" />
+</vector>

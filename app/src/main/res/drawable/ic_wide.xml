@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icône Material Design « panorama_wide_angle » (Apache License 2.0, Google). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,6 C14.45,6 16.71,6.2 19.29,6.64 C19.757,8.389 19.995,10.19 20,12 C19.995,13.81 19.757,15.611 19.29,17.36 C16.71,17.8 14.45,18 12,18 C9.55,18 7.29,17.8 4.71,17.36 C4.243,15.611 4.005,13.81 4,12 C4.005,10.19 4.243,8.389 4.71,6.64 C7.29,6.2 9.55,6 12,6 M12,4 C9.27,4 6.78,4.24 4.05,4.72 L3.12,4.88 L2.87,5.78 C2.29,7.85 2,9.93 2,12 C2,14.07 2.29,16.15 2.87,18.22 L3.12,19.11 L4.05,19.27 C6.78,19.76 9.27,20 12,20 C14.73,20 17.22,19.76 19.95,19.28 L20.88,19.12 L21.13,18.23 C21.71,16.15 22,14.07 22,12 C22,9.93 21.71,7.85 21.13,5.78 L20.88,4.89 L19.95,4.73 C17.22,4.24 14.73,4 12,4 Z" />
+</vector>
